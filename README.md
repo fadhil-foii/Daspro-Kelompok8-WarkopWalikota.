@@ -1,8 +1,10 @@
-#Tugas Akhir Kelompok-8
-#Mata Kuliah: Dasar Pemrograman
-#Anggota Kelompok:
-#Muhammad faiz (266250126 )
-#Airiel
-#Madinah
-#Marsel
-#Muhammad Fadhil A.R. Lembah (266250122)
+# Tugas Akhir Kelompok 8 - Warkop Walikota
+
+Mata Kuliah: Dasar Pemrograman
+
+## Anggota dan Pembagian Tugas
+- Muhammad Faiz (266250126) - ...
+- Airiel (NIM) - ...
+- Madinah (NIM) - ...
+- Marsel (NIM) - ...
+- Muhammad Fadhil A.R. Lembah (266250122) - ...
