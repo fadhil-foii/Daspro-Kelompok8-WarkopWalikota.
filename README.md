@@ -1,6 +1,6 @@
 # Tugas Akhir Kelompok 8 - Warkop Walikota
 
-Mata Kuliah: Dasar Pemrograman
+Mata Kuliah: Algoritma & Pemrograman
 
 ## Anggota dan Pembagian Tugas
 - Muhammad Faiz (266250126) - ...
