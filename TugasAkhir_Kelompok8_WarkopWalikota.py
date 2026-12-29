@@ -54,3 +54,14 @@ def Faiz_proses_pesanan():
             print("Kode menu tidak valid!")
 
     return pesanan, subtotal, jumlah_minuman
+
+#Anggota 2-Madinah (Fungsi Diskon & Biaya Varian)
+
+def Madinah_hitung_diskon_biaya(subtotal, jumlah_minuman):
+    diskon = 0
+
+    if subtotal > 0 and subtotal % 10000 == 0:
+        diskon = 10000
+
+    biaya_kemasan = jumlah_minuman * 1000
+    return diskon, biaya_kemasan
