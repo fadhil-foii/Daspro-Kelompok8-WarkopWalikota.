@@ -65,3 +65,21 @@ def Madinah_hitung_diskon_biaya(subtotal, jumlah_minuman):
 
     biaya_kemasan = jumlah_minuman * 1000
     return diskon, biaya_kemasan
+
+#Anggota 3-Airiel (Fungsi Validasi String Voucher)
+
+def Airiel_cek_voucher(kode_voucher):
+    if len(kode_voucher) != 8:
+        return False
+
+    empat_terakhir = kode_voucher[4:8]
+
+    if empat_terakhir.isdigit() == False:
+        return False
+
+    total_digit = int(kode_voucher[4]) + int(kode_voucher[5]) + int(kode_voucher[6]) + int(kode_voucher[7])
+
+    if total_digit % 2 == 0:
+        return True
+    else:
+        return False
