@@ -3,6 +3,28 @@
 Mata Kuliah: Dasar Pemrograman
 ## Anggota dan Pembagian Tugas
 - Muhammad Faiz (266250126) - (Fungsi Menu & Validasi Stok) 
+
+#Anggota 1-Faiz (Fungsi Menu & Validasi Stok) 
+
+def Faiz_proses_pesanan():
+    pesanan = [0, 0, 0, 0]
+    subtotal = 0
+    jumlah_minuman = 0
+
+    while True:
+        print("\n=== MENU WARKOP WALIKOTA ===")
+        for i in range(4):
+            print(i + 1, ".", nama_menu[i], "-", kategori_menu[i], "- Rp", harga_menu[i], "- Stok:", stok_menu[i])
+        print("0. Selesai Pesan")
+
+        kode = int(input("Pilih kode menu: "))
+
+        if kode == 0:
+            break
+        elif kode >= 1 and kode <= 4:
+            index = kode - 1
+            jumlah = int(input("Jumlah porsi: "))
+          
 - AIRIEL HENDRIYANSAH (266250124) - (Fungsi Validasi String Voucher) 
 - Madinah (NIM) - ...
 - Marsel (266250123) - ...
