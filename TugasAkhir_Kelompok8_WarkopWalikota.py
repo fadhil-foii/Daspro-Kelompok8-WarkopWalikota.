@@ -83,3 +83,23 @@ def Airiel_cek_voucher(kode_voucher):
         return True
     else:
         return False
+
+#Anggota 4-Marsel & Fadhil (Fungsi Struk & File I/O)
+
+def Marsel_laporan_harian(nama, pesanan, subtotal, diskon, potongan_voucher, biaya_kemasan, total_bayar):
+    print("\n===== STRUK WARKOP WALIKOTA =====")
+    print("Pelanggan:", nama)
+
+    for i in range(4):
+        if pesanan[i] > 0:
+            print(nama_menu[i], "x", pesanan[i], "= Rp", harga_menu[i] * pesanan[i])
+
+    print("Subtotal: Rp", subtotal)
+    print("Diskon: Rp", diskon)
+    print("Potongan Voucher: Rp", potongan_voucher)
+    print("Biaya Kemasan: Rp", biaya_kemasan)
+    print("TOTAL BAYAR: Rp", total_bayar)
+
+    file = open("laporan_warkop_walikota.txt", "a")
+    file.write(nama + "|" + str(total_bayar) + "\n")
+    file.close()
