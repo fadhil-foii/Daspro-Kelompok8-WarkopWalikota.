@@ -36,4 +36,21 @@ def Faiz_proses_pesanan():
         elif kode >= 1 and kode <= 4:
             index = kode - 1
             jumlah = int(input("Jumlah porsi: "))
-          
+        if jumlah <= 0:
+                print("Jumlah harus lebih dari 0!")
+        elif jumlah > stok_menu[index]:
+                print("Stok tidak cukup! Sisa stok:", stok_menu[index])
+        else:
+                stok_menu[index] = stok_menu[index] - jumlah
+                pesanan[index] = pesanan[index] + jumlah
+                subtotal = subtotal + harga_menu[index] * jumlah
+
+        if kategori_menu[index] == "Minuman Dingin":
+                    jumlah_minuman = jumlah_minuman + jumlah
+
+                print("Berhasil beli", nama_menu[index], "x", jumlah)
+                print("Sisa stok sekarang:", stok_menu[index])
+        else:
+            print("Kode menu tidak valid!")
+
+    return pesanan, subtotal, jumlah_minuman
