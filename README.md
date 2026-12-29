@@ -6,5 +6,5 @@ Mata Kuliah: Algoritma & Pemrograman
 - Muhammad Faiz (266250126) - (Fungsi Menu & Validasi Stok) 
 - AIRIEL HENDRIYANSAH (266250124) - (Fungsi Validasi String Voucher) 
 - Madinah (266250125) - ...
-- Marsel (266250123) - ...
+- Marsel (266250123) - (Fungsi Struk & File I/O)
 - Muhammad Fadhil A.R. Lembah (266250122) - (Fungsi Struk & File I/O)
