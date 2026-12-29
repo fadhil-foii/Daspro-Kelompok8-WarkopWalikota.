@@ -124,3 +124,41 @@ def Fadhil_tutup_kasir():
     file = open("laporan_warkop_walikota.txt", "w")
     file.close()
     print("History Penjualan.")
+
+while True:
+    print("\n=== KASIR WARKOP WALIKOTA KELOMPOK 8 ===")
+    print("1. Pelanggan Baru")
+    print("2. TUTUP KASIR")
+
+    pilihan = input("Pilih menu: ")
+
+    if pilihan == "1":
+        nama_pelanggan = input("Nama pelanggan: ")
+        pesanan, subtotal, jumlah_minuman = Faiz_proses_pesanan()
+
+        if subtotal == 0:
+            print("Tidak ada pesanan.")
+        else:
+            diskon, biaya_kemasan = Madinah_hitung_diskon_biaya(subtotal, jumlah_minuman)
+            kode_voucher = input("Kode voucher: ")
+            potongan_voucher = 0
+
+            if kode_voucher != "":
+                if Airiel_cek_voucher(kode_voucher) == True:
+                    potongan_voucher = 5000
+                    print("Voucher valid!")
+                else:
+                    print("Voucher tidak valid!")
+
+            total_bayar = subtotal - diskon - potongan_voucher + biaya_kemasan
+
+            if total_bayar < 0:
+                total_bayar = 0
+
+            Marsel_laporan_harian(nama_pelanggan, pesanan, subtotal, diskon, potongan_voucher, biaya_kemasan, total_bayar)
+
+    elif pilihan == "2":
+        Fadhil_tutup_kasir()
+        break
+    else:
+        print("Pilihan tidak valid!")
