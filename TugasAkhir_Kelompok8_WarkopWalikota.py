@@ -103,3 +103,24 @@ def Marsel_laporan_harian(nama, pesanan, subtotal, diskon, potongan_voucher, bia
     file = open("laporan_warkop_walikota.txt", "a")
     file.write(nama + "|" + str(total_bayar) + "\n")
     file.close()
+    
+def Fadhil_tutup_kasir():
+    total_pendapatan = 0
+
+    file = open("laporan_warkop_walikota.txt", "r")
+    isi_file = file.readlines()
+    file.close()
+
+    print("\n===== TUTUP KASIR =====")
+
+    for baris in isi_file:
+        bagian = baris.strip().split("|")
+        if len(bagian) == 2 and bagian[1].isdigit():
+            print("Pelanggan:", bagian[0], "- Total: Rp", bagian[1])
+            total_pendapatan = total_pendapatan + int(bagian[1])
+
+    print("Total Pendapatan Harian: Rp", total_pendapatan)
+
+    file = open("laporan_warkop_walikota.txt", "w")
+    file.close()
+    print("History Penjualan.")
